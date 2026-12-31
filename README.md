@@ -55,8 +55,8 @@
 | Project | What it is | Stack |
 |---|---|---|
 | 🎪 **[EventSphere](https://github.com/HarisGaba/E-project-4th-semester-Event-Sphere)** · [Live demo](https://event-display-frontend.vercel.app/) | Event & expo management system with a public website and an admin portal | MERN |
-| 🛒 **[Customer Order Portal](https://github.com/HarisGaba/AHWMB_Customer_Order_Portal)** | Online ordering portal with admin panel for a grocery business | TypeScript |
-| 🏢 **[Gaba National](https://github.com/HarisGaba/Gaba-national)** | Business website for a client | Next.js · TypeScript |
+| 🛒 **[Customer Order Portal](https://github.com/HarisGaba/AHWMB_Customer_Order_Portal)** | Online ordering portal, admin panel and POS for a grocery business | TypeScript |
+| 🏢 **[Gaba National](https://github.com/HarisGaba/Gaba-national)** | E-commerce website with admin dashboard and page builder for a client | Next.js · TypeScript |
 | 🏘️ **[SmartSociety](https://github.com/HarisGaba/SmartSociety)** | Housing society management system | ASP.NET Core |
 | 🚗 **[Car Showroom](https://github.com/HarisGaba/E-project-3rd-semester-Car-showroom-)** | Vehicle showroom web app | .NET |
 | 🖊️ **[Pen & Paper](https://github.com/HarisGaba/e-project-2nd-semester)** · [Live demo](https://pen-paper-project.freedev.app/) | Stationery e-commerce store | PHP · MySQL |
@@ -65,11 +65,12 @@
 
 👉 See everything on my **[portfolio](https://portfolio-763t-eight.vercel.app/)**
 
-### 📊 GitHub stats
+### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HarisGaba&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarisGaba&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=HarisGaba&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/14b8a6/HarisGaba" alt="Contribution chart" width="100%" />
 </p>
 
 ### 🤝 Let's work together
